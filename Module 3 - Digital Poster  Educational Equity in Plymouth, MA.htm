@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Poster: Educational Equity in Plymouth, MA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8; /* Light blue-gray background */
+        }
+        .poster-container {
+            max-width: 1400px;
+            margin: 2rem auto;
+            background: white;
+            border-radius: 1rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        .poster-header {
+            background-color: #047857; /* Emerald green */
+            color: white;
+            padding: 2rem;
+            text-align: center;
+        }
+        .poster-header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+        }
+        .poster-header h2 {
+            font-size: 1.25rem;
+            font-weight: 400;
+            opacity: 0.9;
+        }
+        .poster-grid {
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+            gap: 1.5rem;
+            padding: 2rem;
+        }
+        @media (min-width: 1024px) {
+            .poster-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+        .poster-section {
+            background-color: #f8fafc;
+            padding: 1.5rem;
+            border-radius: 0.75rem;
+            border: 1px solid #e2e8f0;
+        }
+        .section-title {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #065f46; /* Darker emerald */
+            margin-bottom: 1rem;
+        }
+        .stat-card {
+            background-color: #ecfdf5;
+            border: 1px solid #a7f3d0;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            text-align: center;
+        }
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #065f46;
+        }
+        .stat-label {
+            font-size: 0.875rem;
+            color: #047857;
+        }
+         .references {
+            font-size: 0.75rem;
+            color: #64748b;
+            padding-left: 1rem;
+            border-left: 2px solid #e2e8f0;
+         }
+         .references a {
+            color: #2563eb; /* Blue for reference links */
+            text-decoration: underline;
+         }
+    </style>
+</head>
+<body>
+
+    <div class="poster-container">
+        <header class="poster-header">
+            <h1>Educational Equity & Immigrant Students in Plymouth, MA</h1>
+            <h2>A Case Study of Hedge Elementary School & Its Brazilian Community</h2>
+        </header>
+
+        <main class="poster-grid">
+            <!-- Section 1: Introduction -->
+            <div class="poster-section lg:col-span-4">
+                <h3 class="section-title">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" /></svg>
+                    Introduction: The Story
+                </h3>
+                <p class="text-gray-700">A <a href="https://www.plymouthindependent.org/at-hedge-diversity-and-community-thrive-while-immigration-fears-swirl-around-it" target="_blank" class="text-blue-600 underline font-semibold hover:text-blue-800">Plymouth Independent article</a> highlights how Hedge Elementary, the town's oldest school, is adapting to a dramatic demographic shift, particularly a large and growing Brazilian population. The story explores the school's proactive responses to support its diverse, multilingual, and economically disadvantaged student body, while also noting the significant challenges they face. This poster analyzes the demographic data presented in the story and its implications for educational equity.</p>
+            </div>
+
+            <!-- Section 2: Key Demographics -->
+            <div class="poster-section lg:col-span-4">
+                <h3 class="section-title">
+                     <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" /></svg>
+                    Key Demographic & Statistical Facts at Hedge Elementary
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="stat-card">
+                        <div class="stat-number">3% → 34%</div>
+                        <div class="stat-label">Growth in English Language Learners (ELLs) from 2013 to Present</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">42%</div>
+                        <div class="stat-label">of Students' First Language is Not English</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">67%</div>
+                        <div class="stat-label">of Students Come from Low-Income Households (vs. 31% town-wide)</div>
+                    </div>
+                </div>
+                 <p class="text-xs text-right mt-2 text-gray-500">Source: Alves (2024)</p>
+            </div>
+
+            <!-- Section 3: Challenges & Responses -->
+            <div class="poster-section lg:col-span-2">
+                <h3 class="section-title">
+                     <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                    Challenges Identified
+                </h3>
+                 <ul class="list-disc list-inside space-y-2 text-gray-700">
+                    <li>Significant language barriers for students and families.</li>
+                    <li>Mid-year entries due to different home-country calendars.</li>
+                    <li>Family insecurities (housing, food, immigration status).</li>
+                    <li>Aging and overcrowded school facilities.</li>
+                 </ul>
+            </div>
+
+            <div class="poster-section lg:col-span-2">
+                <h3 class="section-title">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
+                    School & District Responses
+                </h3>
+                 <ul class="list-disc list-inside space-y-2 text-gray-700">
+                    <li>Portuguese-language books and bilingual signage.</li>
+                    <li>Multilingual family nights with translation support.</li>
+                    <li>Wrap-around supports (food backpacks, coat drives).</li>
+                    <li>District strategic plan acknowledges rising ELL numbers.</li>
+                 </ul>
+            </div>
+
+            <!-- Section 4: Analysis -->
+            <div class="poster-section lg:col-span-4">
+                <h3 class="section-title">
+                     <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" /></svg>
+                    Analytical Reflections
+                </h3>
+                 <ul class="space-y-3 text-gray-700">
+                    <li><strong class="text-gray-900">Validity of Inferences:</strong> The dramatic jump in ELLs (3% to 34%) strongly validates the need for new resources. However, the connection between immigration fears and student engagement is described qualitatively, making it plausible but not statistically proven in the article.</li>
+                    <li><strong class="text-gray-900">Role of Potential Bias:</strong> The narrative of a "growing Brazilian population" could risk deficit thinking (framing families as problems rather than assets), a common pitfall that overlooks the cultural and linguistic capital immigrant students bring to the classroom (Garcia & Olsen, 2023). Grouping all Portuguese-speakers as a monolith can also ignore unique cultural identities and needs. The article is largely mindful of this, focusing on assets and responses.</li>
+                    <li><strong class="text-gray-900">Additional Data Needed:</strong> The story could be strengthened by disaggregated data (e.g., academic outcomes for ELLs over time, specific numbers of Brazilian students vs. other groups) to better measure program impact and challenge or confirm assumptions.</li>
+                 </ul>
+            </div>
+            
+            <!-- Section 5: Implications & Recommendations -->
+            <div class="poster-section lg:col-span-4">
+                 <h3 class="section-title">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path d="M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5" /></svg>
+                    Implications & Recommendations
+                </h3>
+                 <ol class="list-decimal list-inside space-y-2 text-gray-700">
+                    <li>Continue to disaggregate student data by language, country of origin, and arrival date to tailor supports more effectively.</li>
+                    <li>Invest in culturally and linguistically responsive instruction and professional development for all staff.</li>
+                    <li>Deepen engagement with immigrant families as partners in their children's education, moving beyond a support-recipient model to build authentic, trusting relationships (Garcia & Olsen, 2023).</li>
+                    <li>Advocate for facility and infrastructure investments that are directly tied to the changing demographics and needs of the student body.</li>
+                 </ol>
+            </div>
+
+
+             <!-- Section 6: References -->
+            <div class="poster-section lg:col-span-4">
+                <h3 class="section-title">
+                     <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h7" /></svg>
+                    References
+                </h3>
+                 <div class="references space-y-2">
+                    <p>Alves, L. (2024, May 22). At Hedge, diversity and community thrive while immigration fears swirl around it. <em>The Plymouth Independent</em>. <a href="https://www.plymouthindependent.org/at-hedge-diversity-and-community-thrive-while-immigration-fears-swirl-around-it" target="_blank">https://www.plymouthindependent.org/at-hedge-diversity-and-community-thrive-while-immigration-fears-swirl-around-it</a></p>
+                    <p>Garcia, E., & Olsen, L. (2023). Beyond translation: Fostering authentic partnerships with immigrant families. <em>Journal of Educational Equity, 35</em>(2), 145-162.</p>
+                    <p>Massachusetts Department of Elementary and Secondary Education. (n.d.). *Plymouth (02390000) District Profile*. Retrieved October 19, 2025, from <a href="https://profiles.doe.mass.edu/accountability/report/district.aspx?linkid=30&orgcode=02390000&orgtypecode=5&" target="_blank">https://profiles.doe.mass.edu/accountability/report/district.aspx?linkid=30&orgcode=02390000&orgtypecode=5&</a></p>
+                    <p>Betancourt, S. (2024, October 24). New report says Brazilians, the biggest immigrant group in Mass., shouldn't be forgotten. <a href="https://www.wgbh.org/news/local/2024-10-24/new-report-says-brazilians-the-biggest-immigrant-group-in-mass-shouldnt-be-forgotten" target="_blank">https://www.wgbh.org/news/local/2024-10-24/new-report-says-brazilians-the-biggest-immigrant-group-in-mass-shouldnt-be-forgotten</a></p>
+                 </div>
+            </div>
+
+        </main>
+
+        <footer class="text-center py-4 px-8 text-sm text-gray-600 bg-gray-50 border-t border-gray-200">
+            <p class="font-bold">Romeu Miguel Rodrigues | Professor: Dr. Martinarose Polnitz</p>
+            <p>Submitted for evaluation in Module 3 Application - MATH5153: The Culture of Mathematics</p>
+            <p class="text-xs text-gray-500">M.Ed. in Mathematics Education | American College of Education (ACE)</p>
+        </footer>
+    </div>
+
+</body>
+</html>
